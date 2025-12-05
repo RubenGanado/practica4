@@ -1,7 +1,7 @@
 import { ObjectId } from "mongodb";
 import { getDB } from "../db/mongo"
 import { IResolvers } from "@graphql-tools/utils";
-import { UserVideoGame } from "../types/Users";
+import { UserVideoGame } from "../types/users";
 import { createUser, validateUser } from "../collections/usersvideogames";
 import { signToken } from "../auth";
 import { VideoGame } from "../types/VideoGame";

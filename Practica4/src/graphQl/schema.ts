@@ -3,10 +3,12 @@ import { gql } from "apollo-server";
 
 
 export const typeDefs = gql`
-  type User {
-    _id: ID!
-    email: String!
-    videoGameLibrary: [VideoGame]!
+  type Users = {
+    _id: ObjectId
+    username: String
+    email: String
+    password: String
+    createdAt: Date 
   }
 
   type VideoGame {
