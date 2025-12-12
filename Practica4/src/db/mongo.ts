@@ -5,7 +5,7 @@ dotenv.config();
 
 let client: MongoClient;
 let dB: Db;
-const dbName = "baseRuben";
+const dbName = "baseRubenPractica4";
 
 export const connectToMongoDB = async () => {
     try{

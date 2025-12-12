@@ -4,16 +4,19 @@ import bcrypt from "bcryptjs";
 
 
 
-const COLLECTION = "usersVideoGames";
+const COLLECTION = "usersProyectos";
 
 
-export const createUser = async (email: string, password: string) => {
+export const createUser = async (email: string, username:string, password: string) => {
     const db = getDB();
     const toEncriptao = await bcrypt.hash(password, 10);
 
     const result = await db.collection(COLLECTION).insertOne({
         email,
-        password: toEncriptao
+        username,
+        password: toEncriptao,
+        createdAt: new Date(),
+        members: [],
     });
 
     return result.insertedId.toString();
