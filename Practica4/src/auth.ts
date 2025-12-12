@@ -13,7 +13,7 @@ type TokenPayload = {
 }
 
 
-export const signToken = (userId: string) => jwt.sign({ userId }, SUPER_SECRETO!, { expiresIn: "1h" });
+export const signToken = (userId: string) => jwt.sign({ userId }, SUPER_SECRETO!, { expiresIn: "1h" });
 
 
 export const verifyToken = (token: string): TokenPayload | null => {
@@ -28,7 +28,7 @@ export const getUserFromToken = async (token: string) => {
     const payload = verifyToken(token);
     if(!payload) return null;
     const db = getDB();
-    return await db.collection("usersVideoGames").findOne({
+    return await db.collection("UsuariosProyectos").findOne({
         _id: new ObjectId(payload.userId)
     })
 }

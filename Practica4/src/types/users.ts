@@ -5,8 +5,9 @@ import { ObjectId } from "mongodb"
 
 
 
-export type Users = {
-  _id: ObjectId;
+
+export type User = {
+  _id?: ObjectId;
   username: string;
   email: string;
   password: string;

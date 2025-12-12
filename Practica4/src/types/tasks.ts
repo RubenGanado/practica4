@@ -5,16 +5,12 @@ import { ObjectId } from "mongodb"
 
 
 
-export type Tasks = {
-
-
-  _id: ObjectId;
+export type Task ={
+  _id?: ObjectId;
   title: string;
   projectId: ObjectId;
-  assignedTo:ObjectId;
-  status:string;
-  priority:string;
-  dueDate:Date;
-
-  
+  assignedTo?: ObjectId;
+  status: String;
+  priority: String;
+  dueDate: String;
 };
